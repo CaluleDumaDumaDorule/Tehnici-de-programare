@@ -1,0 +1,7 @@
+[
+  {"pid": 4, "nume": "System", "user": "SYSTEM", "cale": "C:\\Windows\\System32\\ntoskrnl.exe"},
+  {"pid": 720, "nume": "svchost.exe", "user": "SYSTEM", "cale": "C:\\Windows\\System32\\svchost.exe"},
+  {"pid": 1502, "nume": "explorer.exe", "user": "dev", "cale": "C:\\Windows\\explorer.exe"},
+  {"pid": 2810, "nume": "python.exe", "user": "dev", "cale": "C:\\Users\\dev\\AppData\\Local\\Temp\\python.exe"},
+  {"pid": 3990, "nume": "winlogon.exe", "user": "dev", "cale": "C:\\Users\\dev\\AppData\\Roaming\\winlogon.exe"}
+]

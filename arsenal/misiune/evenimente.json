@@ -1,0 +1,8 @@
+[
+  {"id": 4624, "nivel": "info", "sursa": "Security", "cont": "dev", "mesaj": "An account was successfully logged on"},
+  {"id": 4625, "nivel": "warning", "sursa": "Security", "cont": "administrator", "mesaj": "An account failed to log on"},
+  {"id": 4625, "nivel": "warning", "sursa": "Security", "cont": "administrator", "mesaj": "An account failed to log on"},
+  {"id": 4688, "nivel": "info", "sursa": "Security", "cont": "dev", "mesaj": "A new process has been created: python.exe"},
+  {"id": 7045, "nivel": "warning", "sursa": "System", "cont": "SYSTEM", "mesaj": "A service was installed: UpdaterSvc"},
+  {"id": 1102, "nivel": "critical", "sursa": "Security", "cont": "dev", "mesaj": "The audit log was cleared"}
+]

@@ -1,0 +1,7 @@
+/usr/bin/passwd
+/usr/bin/sudo
+/bin/mount
+/bin/su
+/usr/bin/python3
+/usr/bin/awk
+/usr/bin/passwd

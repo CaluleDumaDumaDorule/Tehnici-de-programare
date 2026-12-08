@@ -1,0 +1,3 @@
+# /etc/crontab
+*/10 *	* * *	root	/opt/scripts/collect.sh
+0 3	* * *	dev	/home/dev/nightly.sh

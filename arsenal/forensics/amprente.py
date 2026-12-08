@@ -5,7 +5,8 @@ import argparse
 MAGIC = {
     b"\x89PNG": "PNG",
     b"%PDF": "PDF",
-    b"PK\x03\x04": "ZIP"
+    b"PK\x03\x04": "ZIP",
+    b"GIF8": "GIF"
 }
 
 

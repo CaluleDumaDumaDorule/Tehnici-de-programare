@@ -1,0 +1,102 @@
+{
+  "privesc": {
+    "suid": [
+      {
+        "cale": "/bin/mount",
+        "nume": "mount",
+        "risc": "normal"
+      },
+      {
+        "cale": "/bin/su",
+        "nume": "su",
+        "risc": "normal"
+      },
+      {
+        "cale": "/usr/bin/awk",
+        "nume": "awk",
+        "risc": "mare"
+      },
+      {
+        "cale": "/usr/bin/passwd",
+        "nume": "passwd",
+        "risc": "normal"
+      },
+      {
+        "cale": "/usr/bin/python3",
+        "nume": "python3",
+        "risc": "mare"
+      },
+      {
+        "cale": "/usr/bin/sudo",
+        "nume": "sudo",
+        "risc": "normal"
+      }
+    ],
+    "sudo": [
+      {
+        "user": "dev",
+        "drept": "(ALL) NOPASSWD: /usr/bin/python3",
+        "risc": "mare"
+      },
+      {
+        "user": "dev",
+        "drept": "(ALL) /usr/bin/systemctl",
+        "risc": "normal"
+      }
+    ],
+    "cron": [
+      {
+        "user": "root",
+        "comanda": "/opt/scripts/collect.sh",
+        "risc": "normal"
+      },
+      {
+        "user": "dev",
+        "comanda": "/home/dev/nightly.sh",
+        "risc": "normal"
+      }
+    ]
+  },
+  "aparare": [
+    [
+      "198.51.100.23",
+      12
+    ]
+  ],
+  "windows": [
+    {
+      "pid": 2810,
+      "nume": "python.exe",
+      "user": "dev",
+      "cale": "C:\\Users\\dev\\AppData\\Local\\Temp\\python.exe"
+    },
+    {
+      "pid": 3990,
+      "nume": "winlogon.exe",
+      "user": "dev",
+      "cale": "C:\\Users\\dev\\AppData\\Roaming\\winlogon.exe"
+    }
+  ],
+  "forensics": [
+    {
+      "nume": "captura.png",
+      "tip": "PNG",
+      "sha256": "e7e4027ec52bfb5d"
+    },
+    {
+      "nume": "citeste.txt",
+      "tip": "necunoscut",
+      "sha256": "d09fca67b43f3442"
+    },
+    {
+      "nume": "export.zip",
+      "tip": "ZIP",
+      "sha256": "1f7d9c525fe57fb2"
+    },
+    {
+      "nume": "poza.gif",
+      "tip": "GIF",
+      "sha256": "ae9d6e5474838168"
+    }
+  ]
+}

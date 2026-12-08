@@ -1,0 +1,2 @@
+dev : (ALL) NOPASSWD: /usr/bin/python3
+dev : (ALL) /usr/bin/systemctl
